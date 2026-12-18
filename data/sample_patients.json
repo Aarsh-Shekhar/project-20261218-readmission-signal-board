@@ -1,0 +1,146 @@
+[
+  {
+    "id": "patient-001",
+    "exposure": 2879,
+    "signal": 0.538,
+    "urgency": 4
+  },
+  {
+    "id": "patient-002",
+    "exposure": 89593,
+    "signal": 0.388,
+    "urgency": 8
+  },
+  {
+    "id": "patient-003",
+    "exposure": 64804,
+    "signal": 0.205,
+    "urgency": 7
+  },
+  {
+    "id": "patient-004",
+    "exposure": 33354,
+    "signal": 0.823,
+    "urgency": 8
+  },
+  {
+    "id": "patient-005",
+    "exposure": 26427,
+    "signal": 0.21,
+    "urgency": 7
+  },
+  {
+    "id": "patient-006",
+    "exposure": 45414,
+    "signal": 0.331,
+    "urgency": 7
+  },
+  {
+    "id": "patient-007",
+    "exposure": 5599,
+    "signal": 0.287,
+    "urgency": 2
+  },
+  {
+    "id": "patient-008",
+    "exposure": 11809,
+    "signal": 0.571,
+    "urgency": 9
+  },
+  {
+    "id": "patient-009",
+    "exposure": 73453,
+    "signal": 0.489,
+    "urgency": 6
+  },
+  {
+    "id": "patient-010",
+    "exposure": 38443,
+    "signal": 0.716,
+    "urgency": 1
+  },
+  {
+    "id": "patient-011",
+    "exposure": 72437,
+    "signal": 0.689,
+    "urgency": 3
+  },
+  {
+    "id": "patient-012",
+    "exposure": 18462,
+    "signal": 0.302,
+    "urgency": 2
+  },
+  {
+    "id": "patient-013",
+    "exposure": 68579,
+    "signal": 0.135,
+    "urgency": 2
+  },
+  {
+    "id": "patient-014",
+    "exposure": 21304,
+    "signal": 0.763,
+    "urgency": 4
+  },
+  {
+    "id": "patient-015",
+    "exposure": 89610,
+    "signal": 0.563,
+    "urgency": 8
+  },
+  {
+    "id": "patient-016",
+    "exposure": 69488,
+    "signal": 0.499,
+    "urgency": 9
+  },
+  {
+    "id": "patient-017",
+    "exposure": 63905,
+    "signal": 0.526,
+    "urgency": 3
+  },
+  {
+    "id": "patient-018",
+    "exposure": 82413,
+    "signal": 0.796,
+    "urgency": 2
+  },
+  {
+    "id": "patient-019",
+    "exposure": 60022,
+    "signal": 0.858,
+    "urgency": 6
+  },
+  {
+    "id": "patient-020",
+    "exposure": 81371,
+    "signal": 0.936,
+    "urgency": 5
+  },
+  {
+    "id": "patient-021",
+    "exposure": 73317,
+    "signal": 0.267,
+    "urgency": 2
+  },
+  {
+    "id": "patient-022",
+    "exposure": 46418,
+    "signal": 0.663,
+    "urgency": 8
+  },
+  {
+    "id": "patient-023",
+    "exposure": 77439,
+    "signal": 0.258,
+    "urgency": 5
+  },
+  {
+    "id": "patient-024",
+    "exposure": 58045,
+    "signal": 0.218,
+    "urgency": 6
+  }
+]
